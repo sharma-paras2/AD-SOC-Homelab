@@ -168,7 +168,6 @@ AD-SOC-Homelab/
 ├── screenshots/
 │   ├── active-directory/
 │   ├── splunk/
-│   ├── sysmon/
 │   ├── attack-simulation/
 │   ├── atomic-red-team/
 │   └── network/
